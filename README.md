@@ -42,7 +42,7 @@ American, Canadian, English, Scottish, Irish, Northern Irish, Australian and New
 ## Licenses and credits
 
 - [R.A.T.S. Source License](LICENSE): read it, fork it, send fixes; no re-uploads, no reuse in other projects.
-- Voices rendered with Chatterbox by Resemble AI (MIT license).
+- Voices rendered with Chatterbox (MIT license).
 - Each voice is based on one speaker of the CSTR VCTK Corpus, University of Edinburgh (CC BY 4.0).
 - Full credits: [LICENSE-VOICES.md](LICENSE-VOICES.md).
 
