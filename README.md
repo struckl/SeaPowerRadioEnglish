@@ -13,4 +13,4 @@ CC BY 4.0); credits in [LICENSE-VOICES.md](LICENSE-VOICES.md).
 
 License: [R.A.T.S. Source License](LICENSE): read it, fork it, send fixes; no re-uploads, no reuse in other projects.
 
-*R.A.T.S. – Ratte's Assorted Tactical Systems*
+*R.A.T.S. - Ratte's Assorted Tactical Systems*
