@@ -7,7 +7,7 @@ The 43 English voices for [R.A.T.S. Radio](https://github.com/struckl/SeaPowerRa
 | Questions | [R.A.T.S. Discord](https://discord.gg/CzuHd4f8Yf): help, ideas, talk; the first place to ask |
 | Version | `2.0.0` (unreleased) |
 | Game | declares Sea Power 0.8.7 up to (not including) 0.10.0; not run in the game yet |
-| Needs | [R.A.T.S. Radio](https://steamcommunity.com/sharedfiles/filedetails/?id=3826433579) 2.0 or newer, and so [R.A.T.S. Keel](https://steamcommunity.com/sharedfiles/filedetails/?id=3835527459), the mod loader |
+| Needs | [R.A.T.S. Radio](https://steamcommunity.com/sharedfiles/filedetails/?id=3826433579) 2.0 or newer, and so [Keel](https://steamcommunity.com/sharedfiles/filedetails/?id=3835527459), the mod loader |
 | Get it | not released yet, no Workshop item |
 | Settings | none of its own; voices are chosen in Radio's options |
 | Bug reports | [R.A.T.S. feedback board](https://hub.sewerlabs.dev/s/radio) |
