@@ -1,5 +1,6 @@
 # Changelog
 
-## 2.0.0 - unreleased - first version
+## Unreleased
 
-- The 43 English voices of R.A.T.S. Radio with their mood takes as an item of their own (voice pack nato-en 2.0.0), for Radio 2.0.
+- The 43 English voices with their mood takes as an item of their own (voice pack nato-en), for R.A.T.S. Radio Net
+- Radio Net plays them through Keel Sound, so it needs Keel with Keel Sound

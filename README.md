@@ -1,15 +1,15 @@
 # Sea Power: R.A.T.S. Radio English
 
-The 43 English voices for [R.A.T.S. Radio](https://github.com/struckl/SeaPowerRadio), as an item of their own (voice pack `nato-en`).
+The 43 English voices for [R.A.T.S. Radio Net](https://github.com/struckl/SeaPowerRadio), as an item of their own (voice pack `nato-en`).
 
 | | |
 | --- | --- |
 | Questions | [R.A.T.S. Discord](https://discord.gg/CzuHd4f8Yf): help, ideas, talk; the first place to ask |
-| Version | `2.0.0` (unreleased) |
+| Version | unreleased (the first version gets its number on release day) |
 | Game | declares Sea Power 0.8.7 up to (not including) 0.10.0; not run in the game yet |
-| Needs | [R.A.T.S. Radio](https://steamcommunity.com/sharedfiles/filedetails/?id=3826433579) 2.0 or newer, and so [Keel](https://steamcommunity.com/sharedfiles/filedetails/?id=3835527459), the mod loader |
+| Needs | R.A.T.S. Radio Net (its Workshop item is decided with the release), and so [Keel](https://steamcommunity.com/sharedfiles/filedetails/?id=3835527459), the mod loader, with Keel Sound |
 | Get it | not released yet, no Workshop item |
-| Settings | none of its own; voices are chosen in Radio's options |
+| Settings | none of its own; voices are chosen in Radio Net's options |
 | Bug reports | [R.A.T.S. feedback board](https://hub.sewerlabs.dev/s/radio) |
 | Source | R.A.T.S. Source License, see `LICENSE` |
 
@@ -21,13 +21,13 @@ The 43 English voices for [R.A.T.S. Radio](https://github.com/struckl/SeaPowerRa
 
 ## Install
 
-1. Install R.A.T.S. Radio 2.0 or newer.
+1. Install R.A.T.S. Radio Net.
 2. Install this pack and switch both on in the game's Mod Manager.
 
 ## Building
 
-- This repo holds only the item's page and packaging. The pack's files are in Radio's repo (`mod/voices/`); the rendered clips are not in git.
-- Needs the Radio repo next to this one (`..\SeaPowerRadio`, with the 2.0 metadata).
+- This repo holds only the item's page and packaging. The pack's files are in Radio Net's repo (`SeaPowerRadio`, `mod/voices/`); the rendered clips are not in git.
+- Needs the Radio Net repo next to this one (`..\SeaPowerRadio`).
 
 ```powershell
 powershell -File tools\package.ps1 [-RadioDir <Radio checkout>] [-VoicesDir <clips>] [-Install]
