@@ -7,7 +7,7 @@ The 43 English voices for [R.A.T.S. Radio Net](https://github.com/struckl/SeaPow
 | Questions | [R.A.T.S. Discord](https://discord.gg/CzuHd4f8Yf): help, ideas, talk; the first place to ask |
 | Version | unreleased (the first version gets its number on release day) |
 | Game | declares Sea Power 0.8.7 up to (not including) 0.10.0; not run in the game yet |
-| Needs | R.A.T.S. Radio Net (its Workshop item is decided with the release), and so [Keel](https://steamcommunity.com/sharedfiles/filedetails/?id=3835527459), the mod loader, with Keel Sound |
+| Needs | R.A.T.S. Radio Net (its Workshop item is decided with the release), and so [Keel](https://steamcommunity.com/sharedfiles/filedetails/?id=3835527459), the mod loader, with Keel Audio |
 | Get it | not released yet, no Workshop item |
 | Settings | none of its own; voices are chosen in Radio Net's options |
 | Bug reports | [R.A.T.S. feedback board](https://hub.sewerlabs.dev/s/radio) |
