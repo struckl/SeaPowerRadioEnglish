@@ -16,7 +16,6 @@ The 43 English voices for [R.A.T.S. Radio Net](https://github.com/struckl/SeaPow
 ## Features
 
 - 43 voices: American, Canadian, English, Scottish, Irish, Northern Irish, Australian and New Zealand accents, men and women.
-- The pack comes with its mood takes.
 - Data only, no DLL. Pack format: Radio's `docs/voice-packs.md` and `docs/rats-bus.md`.
 
 ## Install
