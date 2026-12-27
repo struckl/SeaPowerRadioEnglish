@@ -1,33 +1,32 @@
 # Sea Power: R.A.T.S. Radio English
 
-The 43 English voices for [R.A.T.S. Radio](https://github.com/struckl/SeaPowerRadio), as an item of their own (voice pack `nato-en`).
+The 43 English voices for [R.A.T.S. Radio Net](https://github.com/struckl/SeaPowerRadio), as an item of their own (voice pack `nato-en`).
 
 | | |
 | --- | --- |
 | Questions | [R.A.T.S. Discord](https://discord.gg/CzuHd4f8Yf): help, ideas, talk; the first place to ask |
-| Version | `2.0.0` (unreleased) |
-| Game | declares Sea Power 0.8.7 up to (not including) 0.10.0; not run in the game yet |
-| Needs | [R.A.T.S. Radio](https://steamcommunity.com/sharedfiles/filedetails/?id=3826433579) 2.0 or newer, and so [Keel](https://steamcommunity.com/sharedfiles/filedetails/?id=3835527459), the mod loader |
-| Get it | not released yet, no Workshop item |
-| Settings | none of its own; voices are chosen in Radio's options |
-| Bug reports | [R.A.T.S. feedback board](https://hub.sewerlabs.dev/s/radio) |
+| Version | `1.0.0` (2026-12-27) |
+| Game | Sea Power 0.9.3 (build 261116), the current main version |
+| Needs | [R.A.T.S. Radio Net](https://steamcommunity.com/sharedfiles/filedetails/?id=3826433579), and so [Keel](https://steamcommunity.com/sharedfiles/filedetails/?id=3835527459), the mod loader, 0.10.0 or newer |
+| Get it | Steam Workshop, or the main menu message of Radio Net (about 435 MB) |
+| Settings | none of its own; voices are chosen in Radio Net's options |
+| Bug reports | [R.A.T.S. Discord](https://discord.gg/CzuHd4f8Yf) |
 | Source | R.A.T.S. Source License, see `LICENSE` |
 
 ## Features
 
 - 43 voices: American, Canadian, English, Scottish, Irish, Northern Irish, Australian and New Zealand accents, men and women.
-- The pack comes with its mood takes.
 - Data only, no DLL. Pack format: Radio's `docs/voice-packs.md` and `docs/rats-bus.md`.
 
 ## Install
 
-1. Install R.A.T.S. Radio 2.0 or newer.
+1. Install R.A.T.S. Radio Net.
 2. Install this pack and switch both on in the game's Mod Manager.
 
 ## Building
 
-- This repo holds only the item's page and packaging. The pack's files are in Radio's repo (`mod/voices/`); the rendered clips are not in git.
-- Needs the Radio repo next to this one (`..\SeaPowerRadio`, with the 2.0 metadata).
+- This repo holds only the item's page and packaging. The pack's files are in Radio Net's repo (`SeaPowerRadio`, `mod/voices/`); the rendered clips are not in git.
+- Needs the Radio Net repo next to this one (`..\SeaPowerRadio`).
 
 ```powershell
 powershell -File tools\package.ps1 [-RadioDir <Radio checkout>] [-VoicesDir <clips>] [-Install]
