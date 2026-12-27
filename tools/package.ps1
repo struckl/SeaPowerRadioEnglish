@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-    Stages R.A.T.S. Radio English (the voice pack nato-en) in dist\SeaPowerRadioEnglish\ for the Workshop.
+    Stages R.A.T.S. Radio - English Pack (the voice pack nato-en) in dist\SeaPowerRadioEnglish\ for the Workshop.
 
 .DESCRIPTION
     The pack's files live in R.A.T.S. Radio's repo: metadata in mod\voices\ (voicepack.ini, personas, catalog, names,
@@ -31,7 +31,7 @@ Copy-Item (Join-Path $root 'LICENSE') (Join-Path $dist 'LICENSE.txt')
 Copy-Item (Join-Path $root 'CHANGELOG.md') $dist   # Keel's What's new shows its newest lines when there are no Workshop notes (local copies, GitHub zips)
 $preview = Join-Path $root 'workshop\preview.jpg'
 if (Test-Path $preview) { Copy-Item $preview $dist }
-Write-Host "Staged R.A.T.S. Radio English in $dist"
+Write-Host "Staged R.A.T.S. Radio - English Pack in $dist"
 if ($Install) {
     Import-Module (Join-Path $root '..\SeaPowerRigging\build\RatsPackage.psm1') -Force
     Install-RatsMod -Dist $dist -GameDir $GameDir

@@ -1,4 +1,4 @@
-# Sea Power: R.A.T.S. Radio English
+# Sea Power: R.A.T.S. Radio - English Pack
 
 The 43 English voices for [R.A.T.S. Radio Net](https://github.com/struckl/SeaPowerRadio), as an item of their own (voice pack `nato-en`).
 
