@@ -10,7 +10,7 @@
 ## Credits
 
 - Rendered with Chatterbox by Resemble AI (MIT license).
-- Each of the 43 voices is based on one speaker of the CSTR VCTK Corpus:
+- Each voice is based on one speaker of the CSTR VCTK Corpus:
 
 > Yamagishi, Junichi; Veaux, Christophe; MacDonald, Kirsten (2019). CSTR VCTK Corpus: English Multi-speaker Corpus
 > for CSTR Voice Cloning Toolkit (version 0.92). University of Edinburgh. The Centre for Speech Technology Research

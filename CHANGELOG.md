@@ -1,8 +1,9 @@
 # Changelog
 
-## 1.0.0 - 2026-12-27 - the voices of R.A.T.S. Radio as an item of their own
+## 1.0.0 - 2026-12-27 - the male voices of R.A.T.S. Radio as an item of their own
 
 ### For players
 
-- **The 43 English voices of R.A.T.S. Radio as an item of their own**: the voice pack NATO (English) for R.A.T.S. Radio Net
-  - why: more languages can come the same way, and an update of the mod no longer touches the voices
+- **The 30 male English voices of R.A.T.S. Radio as an item of their own**: for R.A.T.S. Radio Net
+  - why: you pick the voices you want; with the Female Pack both speak on one net
+  - more languages can come the same way, and an update of the mod no longer touches the voices

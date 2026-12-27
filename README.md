@@ -1,6 +1,6 @@
-# Sea Power: R.A.T.S. Radio - English Pack
+# Sea Power: R.A.T.S. Radio - English Male Pack
 
-The 43 English voices for [R.A.T.S. Radio Net](https://github.com/struckl/SeaPowerRadio), as an item of their own (voice pack `nato-en`).
+The 30 male English voices for [R.A.T.S. Radio Net](https://github.com/struckl/SeaPowerRadio), as an item of their own (voice pack `nato-en`, male part).
 
 | | |
 | --- | --- |
@@ -8,20 +8,21 @@ The 43 English voices for [R.A.T.S. Radio Net](https://github.com/struckl/SeaPow
 | Version | `1.0.0` (2026-12-27) |
 | Game | Sea Power 0.9.3 (build 261116), the current main version |
 | Needs | [R.A.T.S. Radio Net](https://steamcommunity.com/sharedfiles/filedetails/?id=3826433579), and so [Keel](https://steamcommunity.com/sharedfiles/filedetails/?id=3835527459), the mod loader, 0.10.0 or newer |
-| Get it | Steam Workshop, or the main menu message of Radio Net (about 435 MB) |
+| Get it | Steam Workshop, or the main menu message of Radio Net (about 300 MB) |
 | Settings | none of its own; voices are chosen in Radio Net's options |
 | Bug reports | [R.A.T.S. Discord](https://discord.gg/CzuHd4f8Yf) |
 | Source | R.A.T.S. Source License, see `LICENSE` |
 
 ## Features
 
-- 43 voices: American, Canadian, English, Scottish, Irish, Northern Irish, Australian and New Zealand accents, men and women.
+- 30 male voices: American, Canadian, English, Scottish, Irish, Northern Irish and Australian accents.
+- Works alone or together with the Female Pack: folders with the same pack Id are one pack.
 - Data only, no DLL. Pack format: Radio's `docs/voice-packs.md` and `docs/rats-bus.md`.
 
 ## Install
 
 1. Install R.A.T.S. Radio Net.
-2. Install this pack and switch both on in the game's Mod Manager.
+2. Install this pack. It speaks from the next mission on, also without a tick in the Mod Manager; to silence it, unsubscribe.
 
 ## Building
 
