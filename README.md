@@ -22,7 +22,7 @@ The 30 male English voices for [R.A.T.S. Radio Net](https://github.com/struckl/S
 ## Install
 
 1. Install R.A.T.S. Radio Net.
-2. Install this pack. It speaks from the next mission on, also without a tick in the Mod Manager; to silence it, unsubscribe.
+2. Install this pack and switch it on in the Mods menu. It speaks from the next mission on; switched off there, it stays silent.
 
 ## Building
 
